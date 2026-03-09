@@ -1,0 +1,358 @@
+body {
+    font-family: 'poppins', sans-serif;
+}
+
+#headersection {
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 60%;
+    height: auto;
+    margin: 10px 5px;
+}
+
+.menuicon {
+    margin: 20px 0px;
+}
+
+#herosection {
+    background-color: #feeae9;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.price {
+    font-size: larger;
+    font-weight: 600;
+    color: #ff136f;
+}
+
+.buynow {
+    display: flex;
+    flex-direction: column;
+}
+
+.herobutton {
+    margin-top: 5px;
+    width: 100px;
+    height: 35px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: #ff136f;
+    color: white;
+}
+
+.textarea h1 {
+    font-size: xx-large;
+}
+
+.textarea p {
+    width: 50%;
+}
+
+
+#categories {
+    display: flex;
+    justify-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 60px;
+}
+
+
+#categories h3 {
+    color: white;
+    font-weight: 900;
+    font-size: x-large;
+    align-items: center;
+    margin-left: 20px;
+}
+
+#categories img {
+    width: 90px;
+    height: auto;
+    object-fit: cover;
+}
+
+.watch {
+    display: flex;
+    justify-content: space-between;
+    background-color: #FF9C35;
+    padding: 12px;
+    height: 100px;
+    width: 50%;
+    border-radius: 5px;
+
+}
+
+.bag {
+    display: flex;
+    justify-content: space-between;
+    background-color: #FF136F;
+    padding: 12px;
+    height: 100px;
+    width: 50%;
+    border-radius: 5px;
+}
+
+.shoes {
+    display: flex;
+    justify-content: space-between;
+    background-color: #3F07F8;
+    padding: 12px;
+    height: 100px;
+    width: 50%;
+    border-radius: 5px;
+}
+
+
+.shoesCardsection {
+
+    margin: 50px 0px;
+}
+
+#shoessection {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+    gap: 30px;
+}
+
+.shoes1 {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 400px;
+    max-width: 280px;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.shoes1 span {
+    font-size: larger;
+    font-weight: bold;
+}
+
+.shoes1 p {
+    text-align: center;
+}
+
+.shoes1 h3 {
+    font-size: xx-large;
+    margin: 0px 0px;
+    font-weight: 500;
+}
+
+.shoes1 img {
+    height: 150px;
+    width: auto;
+    object-fit: cover;
+}
+
+
+
+.shoesbutton {
+    margin-top: 5px;
+    width: 100px;
+    height: 35px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+
+
+
+#newsletter {
+    height: 400px;
+    width: 1000px;
+    background-color: antiquewhite;
+    margin: 100px auto;
+
+}
+
+.newsletterdesign {
+    height: auto;
+    width: auto;
+    padding: 100px 300px;
+}
+
+.getemail {
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+}
+
+.input {
+    height: 40px;
+    width: 350px;
+    border-radius: 5px;
+    border: none;
+    padding-left: 20px;
+}
+
+.sendbutton {
+    height: 40px;
+    width: 100px;
+    color: white;
+    background-image: linear-gradient(#FF589B, #FF136F);
+    border-radius: 0px 5px 5px 0px;
+    border: none;
+    cursor: pointer;
+}
+
+.texts {
+    padding-left: 40px;
+}
+
+.texts p {
+    font-weight: bolder;
+    font-size: xx-large;
+}
+
+.texts span {
+    font-weight: 300;
+    font-size: smaller;
+
+
+}
+
+
+
+
+@media (max-width:1200px){
+
+    .textarea h1{
+        font-size: 28px;
+    }
+
+    .textarea p{
+        width: 80%;
+        font-size: 14px;
+    }
+
+    .heroimage{
+        width: 350px;
+    }
+
+}
+
+
+
+@media (max-width:992px){
+
+    #categories{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .watch,
+    .bag,
+    .shoes{
+        width: 45%;
+    }
+
+    #shoessection{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .shoes1{
+        width: 80%;
+    }
+
+    #newsletter{
+        width: 90%;
+    }
+
+    .input{
+        width: 250px;
+    }
+
+}
+
+
+@media (max-width:640px){
+
+    #herosection{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .textarea p{
+        width: 100%;
+    }
+
+    .heroimage{
+        width: 100%;
+    }
+
+    #categories{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .watch,
+    .bag,
+    .shoes{
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+    }
+
+    .watch img,
+    .bag img,
+    .shoes img{
+        margin-top: 10px;
+    }
+
+    #shoessection{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .shoes1{
+        width: 90%;
+    }
+
+    #newsletter{
+        width: 95%;
+        height: auto;
+    }
+
+    .newsletterdesign{
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .getemail{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .input{
+        width: 100%;
+    }
+
+    .sendbutton{
+        width: 120px;
+        border-radius: 5px;
+    }
+
+}
